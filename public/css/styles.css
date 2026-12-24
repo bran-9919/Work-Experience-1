@@ -645,6 +645,10 @@ img {
   gap: 64px;
 }
 
+.contact-form {
+  position: relative;
+}
+
 .contact-form label {
   display: block;
   font-weight: 700;
@@ -666,6 +670,20 @@ img {
 .contact-form textarea {
   min-height: 160px;
   resize: vertical;
+}
+
+/* Honeypot: kept in the DOM for bots, hidden from people. */
+.hp-field {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
 }
 
 .form-status {
